@@ -1,0 +1,95 @@
+:root {
+  --white: #FFF;
+  --black: #182339;
+    --primary: #61ECBC;
+}
+ html {
+   font-size: 62.5%;
+ }
+body{
+  background-image: url("/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+.container {
+    max-width: 60rem;
+    width: 95%;
+    margin: 0 auto;
+}
+.app-title{
+    font-size: 3.8rem;
+    margin-top: 5rem;
+    color: var(--white);
+}
+.app-title span{
+    display: block;
+    color: var(--primary);
+    font-size: 4.4rem;
+}
+.content {
+    margin-top: 5rem;
+    padding: 6rem 2rem;
+    background-color: var(--white);
+    border-radius: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+.form, .field {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.form label {
+    color: var(--black);
+    font-size: 2rem;
+
+}
+.form select {
+    background-color: #ECEBEB;
+    border: none;
+    padding: 1rem;
+    border-radius: 1rem;
+    font-size: 1.8rem;
+}
+.form [type="submit"] {
+    background-color: var(--primary);
+    border: none;
+    padding: 1rem;
+    font-weight: 900;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 2rem;
+    transition: background-color 300ms ease;
+}
+.form [type="submit"]:hover {
+    background-color: #0CB387;
+}
+.error {
+    color: red;
+    font-size: 2rem;
+}
+.result {
+    color: var(--black);
+    font-size: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+.result span {
+ color:#0CB387;
+    font-weight: 900;
+    font-size: 3rem;
+}
+.result-display {
+    margin-top: 5rem;
+}
+.result-display h2 {
+    text-align: center;
+    font-size: 3rem
+}
+.result img {
+    width: 100%;
+}
+.result p {
+    font-size: 2rem
+}
